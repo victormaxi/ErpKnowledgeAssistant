@@ -3,13 +3,34 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
 
+# ==============================================================================
+# Sensitive Application Settings & Secrets
+# ==============================================================================
+# Ignore environment-specific appsettings and secret files containing sensitive data
+[Aa]ppsettings.[Dd]evelopment.json
+[Aa]ppsettings.[Pp]roduction.json
+[Aa]ppsettings.*.json
+![Aa]ppsettings.json
+
+# Local secrets & environment files
+secrets.json
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases & query logs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
 # User-specific files
 *.rsuser
 *.suo
 *.user
 *.userosscache
 *.sln.docstates
-*.env
 
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
@@ -272,7 +293,7 @@ orleans.codegen.cs
 
 # Including strong name files can present a security risk
 # (https://github.com/github/gitignore/pull/2483#issue-259490424)
-#*.snk
+*.snk
 
 # Since there are multiple workflows, uncomment next line to ignore bower_components
 # (https://github.com/github/gitignore/pull/1529#issuecomment-104372622)

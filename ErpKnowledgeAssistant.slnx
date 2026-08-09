@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ErpKnowledgeAssistant.Api/ErpKnowledgeAssistant.Api.csproj" />
+  <Project Path="ErpKnowledgeAssistant.Application/ErpKnowledgeAssistant.Application.csproj" />
+  <Project Path="ErpKnowledgeAssistant.Domain/ErpKnowledgeAssistant.Domain.csproj" />
+  <Project Path="ErpKnowledgeAssistant.Infrastructure/ErpKnowledgeAssistant.Infrastructure.csproj" />
+</Solution>
